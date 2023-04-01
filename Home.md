@@ -5,6 +5,7 @@ I just finished my last year of University Volleyball with McMaster University a
 Ideally, I can land something in a competitive league where I am also gaining playtime to develop, as I have national team aspirations. 
 
 Basic Stats:  
+Year: 1999
 Position: Position 4 and 2  
 Height: 207 cm  
 Weight: 100 kg  
