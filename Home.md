@@ -3,20 +3,20 @@ Hi, my name is Mateusz Wlodarski.
 I'm a Polish Canadian volleyball player (Canadian citizen, currently working on obtaining my Polish Passport).
 I just finished my last year of University Volleyball with McMaster University and am looking to go pro next year.
 
-Basic Stats:
-Position: Position 4 and 2
-Height: 207 cm
-Weight: 100 kg
-Spike: 357 cm 
-Block: 335 cm
-Languages: English, French, Polish
+Basic Stats:  
+Position: Position 4 and 2  
+Height: 207 cm  
+Weight: 100 kg  
+Spike: 357 cm   
+Block: 335 cm  
+Languages: English, French, Polish 
 
-2022-2023 Summary:
-.300 attack efficiency on 364 attempts
-OUA First-team All-Star
-OUA Dale Iwanoczko Award Winner
-OUA Champion
-USports Second-team All-Canadian 
-USports Bronze
-McMaster Dr. Ray Johnson Award Finalist
+2022-2023 Summary:  
+.300 attack efficiency on 364 attempts  
+OUA First-team All-Star  
+OUA Dale Iwanoczko Award Winner  
+OUA Champion  
+USports Second-team All-Canadian  
+USports Bronze  
+McMaster Dr. Ray Johnson Award Finalist 
 
