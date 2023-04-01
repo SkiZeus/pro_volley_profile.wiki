@@ -2,6 +2,7 @@ Hi, my name is Mateusz Wlodarski.
 
 I'm a Polish Canadian volleyball player (Canadian citizen, currently working on obtaining my Polish Passport).
 I just finished my last year of University Volleyball with McMaster University and am looking to go pro next year.
+Ideally, I can land something in a competitive league where I am also gaining playtime to develop, as I have national team aspirations. 
 
 Basic Stats:  
 Position: Position 4 and 2  
