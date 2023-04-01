@@ -20,6 +20,7 @@ OUA Dale Iwanoczko Award Winner
 OUA Champion  
 USports Second-team All-Canadian  
 USports Bronze  
+Team MVP   
 McMaster Dr. Ray Johnson Award Finalist 
 
 Other information:
