@@ -21,3 +21,6 @@ USports Second-team All-Canadian
 USports Bronze  
 McMaster Dr. Ray Johnson Award Finalist 
 
+Other information:
+Team Canada Beach player (Summer 2022)
+
